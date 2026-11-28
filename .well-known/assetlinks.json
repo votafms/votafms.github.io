@@ -1,9 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.votafms.twa",
-        "sha256_cert_fingerprints": ["BA:AE:06:62:41:10:44:70:21:CA:E2:FE:E5:99:36:88:94:F6:37:83:B8:EF:60:20:BB:AA:A3:30:C3:F2:E3:31"]
-      }
-    }]
-
